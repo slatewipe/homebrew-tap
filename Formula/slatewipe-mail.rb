@@ -5,21 +5,21 @@
 class SlatewipeMail < Formula
   desc "Books invoices from your mailbox in Slatewipe"
   homepage "https://github.com/slatewipe/slatewipe-mail"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.1.0/slatewipe-mail_0.1.0_macos_x86_64.tar.gz"
-      sha256 "acd20cf8a3cd82d00f7a78718a2266d94a27c255e556a4228d31122fed71d81b"
+      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.2.0/slatewipe-mail_0.2.0_macos_x86_64.tar.gz"
+      sha256 "ffe707d441c4701b8c88e4c6f93f68a7fe83cb4434da44cfdf541c5a3e7c7c78"
 
       define_method(:install) do
         bin.install "slatewipe-mail"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.1.0/slatewipe-mail_0.1.0_macos_arm64.tar.gz"
-      sha256 "24de69458c2225db4a7b7494b9b3602792e73a4111f7651fbc79434fb1bc9498"
+      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.2.0/slatewipe-mail_0.2.0_macos_arm64.tar.gz"
+      sha256 "d74a9ba0914a61ba0956a6642d667342e9becaef930f2666f554026396dcc6f8"
 
       define_method(:install) do
         bin.install "slatewipe-mail"
@@ -29,15 +29,15 @@ class SlatewipeMail < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.1.0/slatewipe-mail_0.1.0_linux_x86_64.tar.gz"
-      sha256 "546464e0a22b14db2db1b6f2a4e50e124c57407b342801e721e25eb8b126c779"
+      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.2.0/slatewipe-mail_0.2.0_linux_x86_64.tar.gz"
+      sha256 "45815b519bf651c1fe4a8b63f9668793550de444b942883d991ae463e7e65397"
       define_method(:install) do
         bin.install "slatewipe-mail"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.1.0/slatewipe-mail_0.1.0_linux_arm64.tar.gz"
-      sha256 "b71fc6a695825bf944e95c4f2f6013a89f30a06838c88036a3e8b3e014ed7c6b"
+      url "https://github.com/slatewipe/slatewipe-mail/releases/download/v0.2.0/slatewipe-mail_0.2.0_linux_arm64.tar.gz"
+      sha256 "2f5496752dd81c060c39bbe2ed63de9c2dd459bfb952e734293187a9e05b0ffa"
       define_method(:install) do
         bin.install "slatewipe-mail"
       end
